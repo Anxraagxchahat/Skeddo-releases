@@ -10,10 +10,10 @@
 
 <br/>
 
-[![Version](https://img.shields.io/badge/Version-v1.0.24-F6A72B?style=for-the-badge)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
+[![Latest APK](https://img.shields.io/badge/APK-v1.0.24-F6A72B?style=for-the-badge)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
 [![Size](https://img.shields.io/badge/APK_Size-32.74_MB-1F201D?style=for-the-badge)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
-[![Updates](https://img.shields.io/badge/OTA_Updates-Enabled-22C55E?style=for-the-badge)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
+[![Live OTA](https://img.shields.io/badge/Live_OTA-v1.0.26-22C55E?style=for-the-badge)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
 
 <br/>
 
@@ -43,7 +43,7 @@
 
 > **Release Type:** Android APK (Beta)  
 > **File:** `Skeddo.apk` (`32.74 MB`)  
-> **Bundled OTA:** `v1.0.24` (Live OTA: `v1.0.25` auto-syncs safely in background)
+> **Bundled OTA:** `v1.0.24` (Live OTA: **`v1.0.26`** auto-syncs safely in background)
 
 ### Highlights
 - **Safe Background OTA Updates** — Silently stages updates in the background with **`Update Now` / `Later`** and never restarts during Razorpay Checkout or active Focus timers.
