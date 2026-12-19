@@ -10,14 +10,14 @@
 
 <br/>
 
-[![Latest APK](https://img.shields.io/badge/APK-v1.0.27-F6A72B?style=for-the-badge)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
+[![Latest APK](https://img.shields.io/badge/APK-v1.0.28-F6A72B?style=for-the-badge)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
-[![Size](https://img.shields.io/badge/APK_Size-32.74_MB-1F201D?style=for-the-badge)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
-[![Live OTA](https://img.shields.io/badge/Live_OTA-v1.0.27-22C55E?style=for-the-badge)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
+[![Size](https://img.shields.io/badge/APK_Size-32.76_MB-1F201D?style=for-the-badge)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
+[![Live OTA](https://img.shields.io/badge/Live_OTA-v1.0.28-22C55E?style=for-the-badge)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
 
 <br/>
 
-**[⬇️ Download Latest Skeddo APK (`v1.0.27`)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest/download/Skeddo.apk)**  
+**[⬇️ Download Latest Skeddo APK (`v1.0.28`)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest/download/Skeddo.apk)**  
 *Direct high-speed CDN download · Verified build · Zero ads during active Focus sessions*
 
 <br/>
@@ -39,18 +39,18 @@
 
 ---
 
-## 🚀 Latest Release — `v1.0.27`
+## 🚀 Latest Release — `v1.0.28`
 
-> **Release Type:** Android APK (Direct In-App Updater)  
-> **File:** `Skeddo.apk` (`32.74 MB`)  
-> **Bundled OTA:** `v1.0.27`
+> **Release Type:** Android APK (Real Native App Blocker & UI Polish)  
+> **File:** `Skeddo.apk` (`32.76 MB`)  
+> **Bundled OTA:** `v1.0.28`
 
 ### Highlights
-- **Zero-Chrome In-App APK Downloader** — Downloads updates **directly inside Skeddo** with a live `0% → 100%` progress bar (`MB / MB`) and launches Android's installer popup immediately.
-- **Settings → Check for Updates** — New manual update checker showing current version, release date, and instant update availability.
-- **Mandatory In-App APK Update Gate** — Wired to GitHub Releases; freezes older unsupported APKs (`< min_native_version`).
-- **Safe Background OTA Updates** — Silently stages updates with **`Update Now` / `Later`**, never interrupts Razorpay Checkout or active Focus timers, plus one-time **What's New** dialog.
-- **StandBy 3-Zone Landscape & Smart WakeLock** — Rotated safe-area fix, centered clock stage, and screen stays ON while running.
+- **Real Native Android App Blocker (`SkeddoAppBlocker`)** — Actually scans installed user apps with real launcher icons via `PackageManager` (excludes calls/SMS/camera/settings/alarms).
+- **Focus Guard Overlay & Notification Mute** — Active Focus sessions launch a full-screen **`Back to Focus`** (plus **`Take a Break`** when breaks remain) overlay over blocked apps and silence their notifications automatically.
+- **Exact Permission Settings Routing** — Direct 1-tap routing for **Usage Access**, **Display Over Other Apps**, **Notification Access**, and **Unrestricted Battery**.
+- **Mode Switcher Visibility Rule** — Top `Skeddo | Focus` pill now shows **only** on Skeddo **Home** and Focus **Timer** tabs.
+- **Attendance Ring Sizing Fix** — Crisp `16.5px` percentage readout inside the `84px` ring with clean breathing room even at `100.0%`.
 
 ---
 
@@ -68,7 +68,7 @@
 You can confirm your downloaded APK matches the official build checksum (`SHA-256`):
 
 ```text
-3D2F06B1046C494902D7B7B062B1E51CCF3CD5018CE12CFECBA0C5CC3D10AB05
+CA06E46D49041DFA7CCEACE55A78E94B26ACFA230689351566D4BC6CE1966150
 ```
 
 ---
@@ -77,6 +77,7 @@ You can confirm your downloaded APK matches the official build checksum (`SHA-25
 
 | Version | Type | Highlights |
 |---|---|---|
+| **`v1.0.28`** | APK | Real native Android App Blocker (`FocusBlockerService`, `FocusNotificationListenerService`, real app icon scanner, `Back to Focus` / `Take a Break` overlay), Attendance ring `53.0%` sizing fix, `Skeddo/Focus` switcher restricted to `Home` & `Timer` |
 | **`v1.0.27`** | APK | Native Zero-Chrome in-app APK downloader (`0%→100%` progress bar + direct installer popup), Settings **Check for Updates** row |
 | **`v1.0.26`** | APK + OTA | Mandatory/Optional APK Update Gate, Settings App Info version sync (`1.0.26`), enlarged `Skeddo / Focus` mode switcher (`228×42px`) |
 | **`v1.0.25`** | OTA | Mandatory/Optional In-App APK Update Gate wired to GitHub Releases; fixed "What's New" modal repeating after tapping **OK** |
