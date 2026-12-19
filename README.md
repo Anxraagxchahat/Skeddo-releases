@@ -14,6 +14,7 @@
 [![Platform](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
 [![Size](https://img.shields.io/badge/APK_Size-32.76_MB-1F201D?style=for-the-badge)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
 [![Live OTA](https://img.shields.io/badge/Live_OTA-v1.0.28-22C55E?style=for-the-badge)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F67_Clean-22C55E?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/ca06e46d49041dfa7cceace55a78e94b26acfa230689351566d4bc6ce1966150)
 
 <br/>
 
@@ -70,6 +71,9 @@ You can confirm your downloaded APK matches the official build checksum (`SHA-25
 ```text
 CA06E46D49041DFA7CCEACE55A78E94B26ACFA230689351566D4BC6CE1966150
 ```
+
+**VirusTotal Security Scan (`v1.0.28`):** **0 / 67 engines flagged** — [View live VirusTotal report](https://www.virustotal.com/gui/file/ca06e46d49041dfa7cceace55a78e94b26acfa230689351566d4bc6ce1966150)
+
 
 ---
 
