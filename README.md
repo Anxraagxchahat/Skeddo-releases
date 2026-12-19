@@ -76,10 +76,16 @@ You can confirm your downloaded APK matches the official build checksum (`SHA-25
 
 ## 📜 Release History
 
-| Version | Highlights |
-|---|---|
-| **`v1.0.24`** | Safe Background OTA, StandBy 3-Zone Landscape + Safe-Area, Smart WakeLock, Ongoing Timer Notification, Overlay Fix |
-| **`v1.0.19`** | Focus Mode (5 Tabs), 6 StandBy Clocks, 1v1 Study Rooms, Focus Community & XP Rules, Legal & DPDP v1.2 |
+| Version | Type | Highlights |
+|---|---|---|
+| **`v1.0.25`** | OTA | Mandatory/Optional In-App APK Update Gate wired to GitHub Releases; fixed "What's New" modal repeating after tapping **OK** |
+| **`v1.0.24`** | APK + OTA | Safe Background OTA updates (`Update Now` / `Later`, never interrupts payment or active timer); one-time **What's New** modal; StandBy rotated safe-area fix & symmetric 3-zone grid |
+| **`v1.0.23`** | OTA | StandBy 3-zone landscape layout (left face rail, enlarged center clock stage, right Pause/Resume); smart Screen WakeLock (stays ON while running, sleeps normally when paused) |
+| **`v1.0.22`** | OTA | StandBy auto-landscape on open & auto-restore portrait on exit; responsive sizing for all 6 clocks (Chrono, Solar, Analog, Flip, Night, Minimal); notification `End Session` opens Focus Mode summary |
+| **`v1.0.21`** | OTA | Ongoing Android Focus timer notification (`Pause` / `Resume` / `End Session` actions) + exact wall-clock completion alert |
+| **`v1.0.20`** | OTA | Fixed transparent overlay overlap on Secure Offline Gate, Maintenance Gate & ErrorBoundary (`bg-app` + solid card surface) |
+| **`v1.0.19`** | APK + OTA | Full Focus Mode (Timer, Apps Blocker, Community, Stats, Settings), 6 StandBy clocks, Web Audio focus sounds, 1v1 Study Rooms, animated `SplashMascot`, Skeddo/Focus mode switcher, Admin Delete/Edit moderation, XP Rules page, dynamic `₹15/₹69` pricing, free semester-end JSON reset, Home flicker fix, Legal & DPDP v1.2 |
+| **`v1.0.x`** | Core | **Production Hardening & Security:** Backend-only FCM token storage & rotation, keyset pagination, resumable broadcast workers, React lazy-loading & vendor chunk splitting, CSP & OTA admin hardening, Redis rate-limiting & DB pooling |
 
 ---
 
