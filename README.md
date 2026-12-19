@@ -10,14 +10,14 @@
 
 <br/>
 
-[![Latest APK](https://img.shields.io/badge/APK-v1.0.24-F6A72B?style=for-the-badge)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
+[![Latest APK](https://img.shields.io/badge/APK-v1.0.26-F6A72B?style=for-the-badge)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
 [![Size](https://img.shields.io/badge/APK_Size-32.74_MB-1F201D?style=for-the-badge)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
 [![Live OTA](https://img.shields.io/badge/Live_OTA-v1.0.26-22C55E?style=for-the-badge)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
 
 <br/>
 
-**[⬇️ Download Latest Skeddo APK (`v1.0.24`)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest/download/Skeddo.apk)**  
+**[⬇️ Download Latest Skeddo APK (`v1.0.26`)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest/download/Skeddo.apk)**  
 *Direct high-speed CDN download · Verified build · Zero ads during active Focus sessions*
 
 <br/>
@@ -39,19 +39,19 @@
 
 ---
 
-## 🚀 Latest Release — `v1.0.24`
+## 🚀 Latest Release — `v1.0.26`
 
-> **Release Type:** Android APK (Beta)  
+> **Release Type:** Android APK (Mandatory Update)  
 > **File:** `Skeddo.apk` (`32.74 MB`)  
-> **Bundled OTA:** `v1.0.24` (Live OTA: **`v1.0.26`** auto-syncs safely in background)
+> **Bundled OTA:** `v1.0.26` (Synced with Live OTA `v1.0.26`)
 
 ### Highlights
-- **Safe Background OTA Updates** — Silently stages updates in the background with **`Update Now` / `Later`** and never restarts during Razorpay Checkout or active Focus timers.
-- **StandBy 3-Zone Landscape Layout** — Left face rail, enlarged center clock stage, right `Pause / Resume` rail with rotated safe-area support for notches & gesture bars.
-- **Smart Screen WakeLock** — Keeps the screen **ON** while studying; releases automatically when paused so the phone sleeps normally without cancelling your session.
+- **Mandatory In-App APK Update Gate** — Wired to GitHub Releases; freezes older unsupported APKs (`< min_native_version`) with direct **`Download`** button.
+- **Settings App Info Version Sync** — Fixed stale `1.0.19` version display so Settings always shows the exact running APK/OTA version (`v1.0.26`).
+- **Upgraded Mode Switcher** — Larger, balanced `Skeddo | Focus` pill (`228×42px`, `13px` typography, crisp spacing).
+- **Safe Background OTA Updates** — Silently stages updates in the background with **`Update Now` / `Later`**, never interrupts Razorpay Checkout or active Focus timers, plus one-time **What's New** dialog.
+- **StandBy 3-Zone Landscape Layout** — Left face rail, enlarged center clock stage, right `Pause / Resume` rail with rotated safe-area fix & smart Screen WakeLock.
 - **Ongoing Timer Notification** — Quick `Pause` / `Resume` / `End Session` directly from the notification shade; tapping `End Session` opens **Focus Mode** summary.
-- **Overlay & Rendering Fix** — Fixed transparent background bleed on Secure Connection, Maintenance & Error overlays.
-- **Legal & DPDP v1.2** — Dedicated **DPDP Act & Data Rights** page plus updated Terms, Privacy & Refund policies.
 
 ---
 
@@ -69,7 +69,7 @@
 You can confirm your downloaded APK matches the official build checksum (`SHA-256`):
 
 ```text
-0711DD954D93CF98C8668EA45390B2D14376931C3EEA5F83533BDB9476632659
+F2AFC7DC6F7C4551DBA479045CDBF1CA768DECE5202EC2DB222BBF0C884C9DC1
 ```
 
 ---
@@ -78,7 +78,7 @@ You can confirm your downloaded APK matches the official build checksum (`SHA-25
 
 | Version | Type | Highlights |
 |---|---|---|
-| **`v1.0.26`** | OTA | Enlarged & polished top `Skeddo / Focus` mode switcher (`228×42px`, crisper `13px` typography, balanced dot & lock spacing, smoother light/dark surface) |
+| **`v1.0.26`** | APK + OTA | Mandatory/Optional APK Update Gate, Settings App Info version sync (`1.0.26`), enlarged `Skeddo / Focus` mode switcher (`228×42px`) |
 | **`v1.0.25`** | OTA | Mandatory/Optional In-App APK Update Gate wired to GitHub Releases; fixed "What's New" modal repeating after tapping **OK** |
 | **`v1.0.24`** | APK + OTA | Safe Background OTA updates (`Update Now` / `Later`, never interrupts payment or active timer); one-time **What's New** modal; StandBy rotated safe-area fix & symmetric 3-zone grid |
 | **`v1.0.23`** | OTA | StandBy 3-zone landscape layout (left face rail, enlarged center clock stage, right Pause/Resume); smart Screen WakeLock (stays ON while running, sleeps normally when paused) |
