@@ -1,47 +1,72 @@
 <div align="center">
 
-# Skeddo by OpportunityX
+<br/>
 
-**Official Android APK Releases & Changelogs**
+# **Skeddo**
 
-Smart attendance tracking, timetable management, **Focus Mode & Pomodoro**, **StandBy desk clocks**, and student community — all in one app.
+### Smart Student Companion · By **OpportunityX**
 
-[![Latest Release](https://img.shields.io/github/v/release/Anxraagxchahat/Skeddo-releases?label=Latest%20APK&color=F6A72B&style=for-the-badge)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
-[![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
+**Attendance Tracking · Smart Skip · Focus Mode & Pomodoro · StandBy Desk Clocks · Student Community**
 
-### [Download Latest Skeddo APK (`v1.0.24`)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest/download/Skeddo.apk)
+<br/>
+
+[![Version](https://img.shields.io/badge/Version-v1.0.24-F6A72B?style=for-the-badge)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
+[![Platform](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
+[![Size](https://img.shields.io/badge/APK_Size-32.74_MB-1F201D?style=for-the-badge)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
+[![Updates](https://img.shields.io/badge/OTA_Updates-Enabled-22C55E?style=for-the-badge)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
+
+<br/>
+
+**[⬇️ Download Latest Skeddo APK (`v1.0.24`)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest/download/Skeddo.apk)**  
+*Direct high-speed CDN download · Verified build · Zero ads during active Focus sessions*
+
+<br/>
 
 </div>
 
 ---
 
-## Latest Release — `v1.0.24`
+## ✨ What's Inside Skeddo
 
-- **APK Size:** `32.74 MB`
-- **SHA-256:** `0711DD954D93CF98C8668EA45390B2D14376931C3EEA5F83533BDB9476632659`
-
-### What's New
-- **Safe Background OTA Updates** — Updates download silently in the background and never interrupt payments or active Focus timers (`Update Now` / `Later` + one-time What's New summary).
-- **Focus Mode & Pomodoro** — 1–300 min Pomodoro & unlimited Stopwatch, breaks, custom study tags, and 1v1 Study Rooms.
-- **StandBy Desk Clocks (6 Faces)** — Minimal, Chrono, Solar, Analog, Flip & Night with auto-landscape, smart WakeLock (stays ON while running, sleeps normally when paused), and rotated safe-area support.
-- **Ongoing Timer Notification** — Quick `Pause` / `Resume` / `End Session` controls directly in the Android notification shade; tapping `End Session` opens Focus Mode summary.
-- **Focus Community & Stats** — Study Feed, Weekly Ranks (IST Monday reset), 8 Focus levels, Daily/Weekly/Monthly/Lifetime stats.
-- **Legal & DPDP v1.2** — Dedicated DPDP Act & Data Rights page plus updated Terms, Privacy & Refund policies.
+| Module | Highlights |
+|---|---|
+| **📊 Smart Attendance** | Track subjects, see exact **Must Attend / Can Miss** counts, and protect your target percentage. |
+| **⏱️ Focus Mode & Pomodoro** | `1–300 min` Pomodoro & unlimited Stopwatch, structured breaks, custom study tags & **1v1 Study Rooms**. |
+| **🕰️ StandBy Desk Clocks** | 6 handcrafted desk clocks (**Minimal, Chrono, Solar, Analog, Flip, Night**) with auto-landscape & smart WakeLock. |
+| **🔔 Live Session Controls** | Ongoing Android notification shade card with **Pause / Resume / End Session** controls. |
+| **🏆 Community & Stats** | Shared Study Feed, Weekly IST Leaderboard, 8 Focus levels & Daily / Weekly / Monthly / Lifetime analytics. |
+| **🛡️ Safe OTA Engine** | Background updates never interrupt payments or running timers — plus one-time **What's New** release notes. |
 
 ---
 
-## How to Install / Update
+## 🚀 Latest Release — `v1.0.24`
+
+> **Release Type:** Android APK (Beta)  
+> **File:** `Skeddo.apk` (`32.74 MB`)  
+> **Bundled OTA:** `v1.0.24` (Live OTA: `v1.0.25` auto-syncs safely in background)
+
+### Highlights
+- **Safe Background OTA Updates** — Silently stages updates in the background with **`Update Now` / `Later`** and never restarts during Razorpay Checkout or active Focus timers.
+- **StandBy 3-Zone Landscape Layout** — Left face rail, enlarged center clock stage, right `Pause / Resume` rail with rotated safe-area support for notches & gesture bars.
+- **Smart Screen WakeLock** — Keeps the screen **ON** while studying; releases automatically when paused so the phone sleeps normally without cancelling your session.
+- **Ongoing Timer Notification** — Quick `Pause` / `Resume` / `End Session` directly from the notification shade; tapping `End Session` opens **Focus Mode** summary.
+- **Overlay & Rendering Fix** — Fixed transparent background bleed on Secure Connection, Maintenance & Error overlays.
+- **Legal & DPDP v1.2** — Dedicated **DPDP Act & Data Rights** page plus updated Terms, Privacy & Refund policies.
+
+---
+
+## 📲 How to Install or Update
 
 1. Tap **[Download Latest Skeddo APK](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest/download/Skeddo.apk)** on your Android phone.
-2. Open the downloaded **`Skeddo.apk`** file.
-3. If prompted, allow **"Install unknown apps"** for your browser.
-4. Tap **Install** (or **Update**). Your account & attendance data stay safe.
+2. Open the downloaded **`Skeddo.apk`** file from your notifications or Downloads folder.
+3. If prompted, enable **"Install unknown apps"** for your browser.
+4. Tap **Install** (or **Update**). All your account, timetable & attendance data remain safe.
 
 ---
 
-## Verify Integrity (Optional)
+## 🔐 Verify APK Integrity
 
-Before installing, you can verify the APK checksum matches:
+You can confirm your downloaded APK matches the official build checksum (`SHA-256`):
 
 ```text
 0711DD954D93CF98C8668EA45390B2D14376931C3EEA5F83533BDB9476632659
@@ -49,6 +74,19 @@ Before installing, you can verify the APK checksum matches:
 
 ---
 
+## 📜 Release History
+
+| Version | Highlights |
+|---|---|
+| **`v1.0.24`** | Safe Background OTA, StandBy 3-Zone Landscape + Safe-Area, Smart WakeLock, Ongoing Timer Notification, Overlay Fix |
+| **`v1.0.19`** | Focus Mode (5 Tabs), 6 StandBy Clocks, 1v1 Study Rooms, Focus Community & XP Rules, Legal & DPDP v1.2 |
+
+---
+
 <div align="center">
-<sub>This repository hosts compiled public Android release binaries only. Source code is private.<br/>© OpportunityX · Skeddo</sub>
+
+<sub>This repository distributes compiled official Android release binaries only.<br/>Source code is proprietary and kept private.</sub>
+
+**Built with ❤️ by OpportunityX · Skeddo**
+
 </div>
