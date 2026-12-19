@@ -78,6 +78,7 @@ You can confirm your downloaded APK matches the official build checksum (`SHA-25
 
 | Version | Type | Highlights |
 |---|---|---|
+| **`v1.0.26`** | OTA | Enlarged & polished top `Skeddo / Focus` mode switcher (`228×42px`, crisper `13px` typography, balanced dot & lock spacing, smoother light/dark surface) |
 | **`v1.0.25`** | OTA | Mandatory/Optional In-App APK Update Gate wired to GitHub Releases; fixed "What's New" modal repeating after tapping **OK** |
 | **`v1.0.24`** | APK + OTA | Safe Background OTA updates (`Update Now` / `Later`, never interrupts payment or active timer); one-time **What's New** modal; StandBy rotated safe-area fix & symmetric 3-zone grid |
 | **`v1.0.23`** | OTA | StandBy 3-zone landscape layout (left face rail, enlarged center clock stage, right Pause/Resume); smart Screen WakeLock (stays ON while running, sleeps normally when paused) |
