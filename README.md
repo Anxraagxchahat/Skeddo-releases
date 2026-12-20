@@ -10,15 +10,15 @@
 
 <br/>
 
-[![Latest APK](https://img.shields.io/badge/APK-v1.0.28-F6A72B?style=for-the-badge)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
+[![Latest APK](https://img.shields.io/badge/APK-v1.0.29-F6A72B?style=for-the-badge)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
 [![Size](https://img.shields.io/badge/APK_Size-32.76_MB-1F201D?style=for-the-badge)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
-[![Live OTA](https://img.shields.io/badge/Live_OTA-v1.0.28-22C55E?style=for-the-badge)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
+[![Live OTA](https://img.shields.io/badge/Live_OTA-v1.0.29-22C55E?style=for-the-badge)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
 [![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F67_Clean-22C55E?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/ca06e46d49041dfa7cceace55a78e94b26acfa230689351566d4bc6ce1966150)
 
 <br/>
 
-**[⬇️ Download Latest Skeddo APK (`v1.0.28`)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest/download/Skeddo.apk)**  
+**[⬇️ Download Latest Skeddo APK (`v1.0.29`)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest/download/Skeddo.apk)**  
 *Direct high-speed CDN download · Verified build · Zero ads during active Focus sessions*
 
 <br/>
@@ -40,18 +40,17 @@
 
 ---
 
-## 🚀 Latest Release — `v1.0.28`
+## 🚀 Latest Release — `v1.0.29`
 
-> **Release Type:** Android APK (Real Native App Blocker & UI Polish)  
+> **Release Type:** Android APK (Solid Focus Guard & Real App Icons)  
 > **File:** `Skeddo.apk` (`32.76 MB`)  
-> **Bundled OTA:** `v1.0.28`
+> **Bundled OTA:** `v1.0.29`
 
 ### Highlights
-- **Real Native Android App Blocker (`SkeddoAppBlocker`)** — Actually scans installed user apps with real launcher icons via `PackageManager` (excludes calls/SMS/camera/settings/alarms).
-- **Focus Guard Overlay & Notification Mute** — Active Focus sessions launch a full-screen **`Back to Focus`** (plus **`Take a Break`** when breaks remain) overlay over blocked apps and silence their notifications automatically.
-- **Exact Permission Settings Routing** — Direct 1-tap routing for **Usage Access**, **Display Over Other Apps**, **Notification Access**, and **Unrestricted Battery**.
-- **Mode Switcher Visibility Rule** — Top `Skeddo | Focus` pill now shows **only** on Skeddo **Home** and Focus **Timer** tabs.
-- **Attendance Ring Sizing Fix** — Crisp `16.5px` percentage readout inside the `84px` ring with clean breathing room even at `100.0%`.
+- **100% Solid Black Block Overlay + Audio Pause** — Blocked apps (Instagram Reels, WhatsApp chats) are now completely blacked out (`#FF111210`) with audio focus pause so nothing plays or shows behind the screen.
+- **Real Installed Apps & Launcher Icons Only** — Auto-scans actual installed apps on open, caches real Android PNG icons cleanly, and hides uninstalled demo apps.
+- **Front-and-Center Focus Permissions Modal** — Prompts for all 4 Focus Guard permissions right when entering Focus Mode with clear explanations and exact Settings links.
+- **Instant Green `Allowed` Status Refresh** — Updates permission badges immediately when returning from Android Settings (no double-tap lag).
 
 ---
 
@@ -69,11 +68,12 @@
 You can confirm your downloaded APK matches the official build checksum (`SHA-256`):
 
 ```text
-CA06E46D49041DFA7CCEACE55A78E94B26ACFA230689351566D4BC6CE1966150
+D7821518946F08DCD5375056892D2DC33B56F875A4549C919EDD39F08B5D25EB
 ```
 
 **VirusTotal Security Scan (`v1.0.28`):** **0 / 67 engines flagged** — [View live VirusTotal report](https://www.virustotal.com/gui/file/ca06e46d49041dfa7cceace55a78e94b26acfa230689351566d4bc6ce1966150)
 
+![VirusTotal 0/67 Clean Scan for Skeddo v1.0.28](./assets/virustotal-v1.0.28.png)
 
 ---
 
@@ -81,6 +81,7 @@ CA06E46D49041DFA7CCEACE55A78E94B26ACFA230689351566D4BC6CE1966150
 
 | Version | Type | Highlights |
 |---|---|---|
+| **`v1.0.29`** | APK | 100% solid black block overlay + Reel audio pause, real cached app icons, dropped uninstalled demo apps, front Focus Permissions modal & instant green `Allowed` refresh |
 | **`v1.0.28`** | APK | Real native Android App Blocker (`FocusBlockerService`, `FocusNotificationListenerService`, real app icon scanner, `Back to Focus` / `Take a Break` overlay), Attendance ring `53.0%` sizing fix, `Skeddo/Focus` switcher restricted to `Home` & `Timer` |
 | **`v1.0.27`** | APK | Native Zero-Chrome in-app APK downloader (`0%→100%` progress bar + direct installer popup), Settings **Check for Updates** row |
 | **`v1.0.26`** | APK + OTA | Mandatory/Optional APK Update Gate, Settings App Info version sync (`1.0.26`), enlarged `Skeddo / Focus` mode switcher (`228×42px`) |
