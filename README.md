@@ -13,7 +13,7 @@
 [![Latest APK](https://img.shields.io/badge/APK-v1.0.29-F6A72B?style=for-the-badge)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
 [![Size](https://img.shields.io/badge/APK_Size-32.76_MB-1F201D?style=for-the-badge)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
-[![Live OTA](https://img.shields.io/badge/Live_OTA-v1.0.29-22C55E?style=for-the-badge)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
+[![Live OTA](https://img.shields.io/badge/Live_OTA-v1.0.29.1-22C55E?style=for-the-badge)](https://github.com/Anxraagxchahat/Skeddo-releases/releases/latest)
 [![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F67_Clean-22C55E?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/ca06e46d49041dfa7cceace55a78e94b26acfa230689351566d4bc6ce1966150)
 
 <br/>
@@ -81,6 +81,7 @@ D7821518946F08DCD5375056892D2DC33B56F875A4549C919EDD39F08B5D25EB
 
 | Version | Type | Highlights |
 |---|---|---|
+| **`v1.0.29.1`** | OTA | True fullscreen StandBy mode — auto-hides Android status bar (time, battery, network) on open and restores on exit |
 | **`v1.0.29`** | APK | 100% solid black block overlay + Reel audio pause, real cached app icons, dropped uninstalled demo apps, front Focus Permissions modal & instant green `Allowed` refresh |
 | **`v1.0.28`** | APK | Real native Android App Blocker (`FocusBlockerService`, `FocusNotificationListenerService`, real app icon scanner, `Back to Focus` / `Take a Break` overlay), Attendance ring `53.0%` sizing fix, `Skeddo/Focus` switcher restricted to `Home` & `Timer` |
 | **`v1.0.27`** | APK | Native Zero-Chrome in-app APK downloader (`0%→100%` progress bar + direct installer popup), Settings **Check for Updates** row |
